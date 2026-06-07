@@ -1,0 +1,60 @@
+{
+    "font awesome 5 brands": {
+        "normal": "font_awesome_5_brands_normal_d4c49d161c39b6c6d5dd539bc8f4c17b"
+    },
+    "font awesome 5 free": {
+        "normal": "C:\\xampp\\htdocs\\jfk2023newdashboard\\public\\assets\\vendor\\php\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/font_awesome_5_free_normal_7e5664dd74a8b23ed125822bca4e144c",
+        "900": "font_awesome_5_free_900_d3206ca7d5bef54703530682d01d826b"
+    },
+    "fontawesome": {
+        "normal": "fontawesome_normal_0fd5e0d71c966d8b8a787cb2a54f0a75"
+    },
+    "nunitoextralight": {
+        "normal": "nunitoextralight_normal_d409427b942954e347b9fe5725a25e65"
+    },
+    "nunitolight": {
+        "normal": "nunitolight_normal_12d494f4626c5b366ccde868646bdf04"
+    },
+    "nunitomedium": {
+        "normal": "nunitomedium_normal_d40b3b961da55dc8f1fa1bfc340002e7"
+    },
+    "nunitoregular": {
+        "normal": "nunitoregular_normal_3bf5ef1c0e1947ce09abad1d2dc7f339"
+    },
+    "nunitobold": {
+        "normal": "nunitobold_normal_a899b3018b680a5a046c13a7ea15fa88"
+    },
+    "nunitosemibold": {
+        "normal": "nunitosemibold_normal_a899b3018b680a5a046c13a7ea15fa88"
+    },
+    "nunitoextrabold": {
+        "normal": "nunitoextrabold_normal_21acf476ac4082060fa65a7ec8b646ad"
+    },
+    "latowebblack": {
+        "normal": "latowebblack_normal_48b21aa34d3759bc413914c6c8a70edc"
+    },
+    "latowebbold": {
+        "normal": "latowebbold_normal_532d11853531090402edc84578dfe77b"
+    },
+    "latowebhairline": {
+        "normal": "latowebhairline_normal_54a61231814e1dc118e4cbd788a7e44b"
+    },
+    "latowebheavy": {
+        "normal": "latowebheavy_normal_830f7e96dbeeb504d5b58438ba8b140b"
+    },
+    "latoweblight": {
+        "normal": "latoweblight_normal_00e68fb02830d72a7401f59db69bece8"
+    },
+    "latowebmedium": {
+        "normal": "latowebmedium_normal_a2cf92e9394cf33a2621c788450c5ed1"
+    },
+    "latoweb": {
+        "normal": "latoweb_normal_dc603ba283fec06f2649e4c88caf5268"
+    },
+    "latowebsemibold": {
+        "normal": "latowebsemibold_normal_aa5dbb15554814a4031cffef495818c0"
+    },
+    "latowebthin": {
+        "normal": "latowebthin_normal_c992ebfa1c68586f31b4922149efe11c"
+    }
+}

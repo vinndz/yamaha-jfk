@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+RewriteEngine on
+Options All -Indexes
+</IfModule>
+
+# <Files function.php>
+# order allow,deny
+# deny from all
+# </Files>
+
+# <Files start.php>
+# order allow,deny
+# deny from all
+# </Files>
+
+ErrorDocument 403 http://localhost/the-barcode-global/
+ 	
